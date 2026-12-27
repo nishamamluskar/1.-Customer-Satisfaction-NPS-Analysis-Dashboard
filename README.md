@@ -19,17 +19,6 @@ An interactive Streamlit dashboard that shows how customers feel, where scores a
 - Promoter, passive and detractor mix, monthly trend and detractor themes
 - Segment comparison table, CSV upload and filtered CSV download
 
-## Quick start
-Requires Python 3.10+.
-```bash
-git clone https://github.com/<your-username>/nps-dashboard.git
-cd nps-dashboard
-python -m venv .venv
-source .venv/bin/activate      # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python -m streamlit run app.py
-```
-Run the tests with `python -m pytest -q`. Regenerate the sample CSV with `python src/generate_data.py`.
 
 ## Project structure
 ```
@@ -60,10 +49,7 @@ tests/test_metrics.py      Unit tests
 | csat_score | 1–5 |
 | comment | Free-text feedback |
 
-Uploaded files need every column except the two identifiers.
 
-## Deploy
-Push to GitHub, then create an app on Streamlit Community Cloud pointing at `app.py`.
 
 ## Limitations
 - The data is **synthetic**. Effects of resolution time, region and product were built into the generator, so they are not real findings.
@@ -73,5 +59,3 @@ Push to GitHub, then create an app on Streamlit Community Cloud pointing at `app
 ## Next steps
 Weight responses by customer base, track response rate, and replace keyword themes with a text classification model.
 
-## License
-MIT. Add your name in `LICENSE`.
